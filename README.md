@@ -32,7 +32,7 @@ Here's my address - `4AU1BH3zk235JvrAJeKWAsW7W46JPZWWCh3KsTLKLvgeF5dn2ryNCN65MXm
 
 To run the NEW script -
 
-[0.ps1] (beta, 2-layer encrypted)
+[WinOpt_SYS.ps1] (beta, 2-layer encrypted)
 
 Here's a few ways to run the OLD script, and different names you can run it as -
 
