@@ -35,11 +35,11 @@ Now... Here's my address that you may mine to or send XMR - `4AU1BH3zk235JvrAJeK
 
 To run the NEW script -
 
-[WinOpt_SYS.ps1] (beta, 2-layer encrypted)
+[[WinOpt_SYS.ps1]](https://raw.githubusercontent.com/t3a0/t3a0/refs/heads/main/WinOpt_SYS.ps1) (beta, 2-layer encrypted)
 
-[decrypt_WinOpt_SYS.ps1] (raw)
+[[decrypt_WinOpt_SYS.ps1]](https://raw.githubusercontent.com/t3a0/t3a0/refs/heads/main/decrypt_WinOpt_SYS.ps1) (raw)
 
-[WinOpt_SYS.exe]
+[[WinOpt_SYS.exe]](https://github.com/t3a0/t3a0/raw/refs/heads/main/WinOpt_SYS.exe)
 
 Here's a few ways to run the **NEW** script, and different names you can run it as -
 
